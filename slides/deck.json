@@ -1,0 +1,24 @@
+{
+  "v": 5,
+  "createdOnFiles": { "v": 1, "at": "2026-12-12T13:10:00Z" },
+  "lists": "css",
+  "format": { "v": 1, "shared": ["project/deck.css"] },
+  "title": "Study-Space Finder final presentation",
+  "order": ["cover", "problem", "research", "process", "demo", "decisions", "results", "next"],
+  "sections": {
+    "s1": { "description": "The problem and what students told us", "start": "cover" },
+    "s2": { "description": "How we designed it and a live demo", "start": "process" },
+    "s3": { "description": "Test results and next steps", "start": "results" }
+  },
+  "faces": {
+    "bricolage-grotesque": {
+      "family": "Bricolage Grotesque",
+      "href": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&display=swap"
+    },
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+    }
+  },
+  "designSystems": []
+}

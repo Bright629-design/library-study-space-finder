@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Booking confirmed</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.ph{position:relative;width:390px;height:844px;box-sizing:border-box;background:#fff;color:#222;font-family:'Patrick Hand','Comic Sans MS',cursive;font-size:18px;line-height:1.25;overflow:hidden;border:2px solid #222}
+.bar{height:60px;box-sizing:border-box;border-bottom:2px solid #222;display:flex;align-items:center;justify-content:center;padding:0 16px;font-size:24px;font-weight:700}
+.box{border:2px solid #222;border-radius:10px;background:#eceae4;box-sizing:border-box}
+.btn{min-height:48px;border:2px solid #222;border-radius:10px;background:#fff;font:inherit;font-weight:700;color:#222;padding:0 16px;cursor:pointer}
+.btn.pri{background:#222;color:#fff}
+.mut{color:#555}
+.attr{display:flex;justify-content:space-between;align-items:center;height:44px;border-bottom:1px solid #999}
+</style>
+</helmet>
+<div class="ph">
+  <div class="bar">Booking confirmed</div>
+  <div style="padding:32px 16px 16px;display:flex;flex-direction:column;align-items:center;gap:20px">
+    <svg width="96" height="96" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="44" fill="#fff" stroke="#222" stroke-width="4"/><path d="M28 50 L42 64 L69 34" fill="none" stroke="#222" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div style="font-size:28px;font-weight:700">Pod B is yours</div>
+    <div class="box" style="width:100%;padding:6px 14px;background:#fff">
+      <div class="attr"><span class="mut">Where</span><b>Pod B, floor 2</b></div>
+      <div class="attr"><span class="mut">Date</span><b>Sat 12 Dec</b></div>
+      <div class="attr"><span class="mut">Time</span><b>2:00 - 4:00 PM</b></div>
+      <div class="attr" style="border-bottom:0"><span class="mut">Group</span><b>4 people</b></div>
+    </div>
+    <div class="mut" style="text-align:center;font-size:17px">Check in at the pod within 10 minutes of 2:00 PM or it will be released to other students.</div>
+  </div>
+  <div style="position:absolute;left:16px;right:16px;bottom:16px;display:flex;flex-direction:column;gap:8px">
+    <div style="display:flex;gap:8px">
+      <button class="btn" style="flex:1;min-height:52px">Show on map</button>
+      <button class="btn" style="flex:1;min-height:52px">Cancel booking</button>
+    </div>
+    <button class="btn pri" style="width:100%;min-height:52px;font-size:20px">Done</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

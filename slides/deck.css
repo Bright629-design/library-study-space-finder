@@ -1,0 +1,68 @@
+/* Palette: one dark, one light, one accent. Type scale: 120 / 72 / 44 / 32 / 28. */
+:root {
+  --ink: #14211D;
+  --paper: #EEF2F0;
+  --paper-2: #E2E9E6;
+  --card: #FAFBFA;
+  --accent: #2B4ACB;
+  --accent-soft: #9DB0FF;
+  --mute: #52635D;
+  --mute-dark: #A9BBB4;
+  --line: #C3D0CB;
+}
+body { font-family: 'Inter', Arial, sans-serif; }
+section {
+  box-sizing: border-box;
+  padding: 128px 128px 160px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  font-family: 'Inter', Arial, sans-serif;
+}
+section.cover { padding: 128px; justify-content: space-between; }
+section.light { background: var(--paper); color: var(--ink); }
+section.light2 { background: var(--paper-2); color: var(--ink); }
+section.dark { background: var(--ink); color: var(--paper); }
+section.blue { background: var(--accent); color: #F4F6FF; }
+
+h1, h2, h3 { font-family: 'Bricolage Grotesque', Arial, sans-serif; margin: 0; }
+h1 { font-size: 120px; font-weight: 700; line-height: 1.05; }
+h2 { font-size: 72px; font-weight: 700; line-height: 1.08; }
+h3 { font-size: 44px; font-weight: 600; line-height: 1.1; }
+p { margin: 0; font-size: 32px; line-height: 1.45; }
+ul, ol { margin: 0; padding-left: 40px; font-size: 32px; line-height: 1.45; }
+li { margin-bottom: 16px; }
+
+.head { display: flex; flex-direction: column; gap: 12px; }
+.head h2 { max-width: 1400px; }
+.eyebrow { font-size: 28px; font-weight: 600; letter-spacing: 0.08em; color: var(--accent); }
+.dark .eyebrow { color: var(--accent-soft); }
+.blue .eyebrow { color: #D6DEFF; }
+.lead { font-size: 36px; line-height: 1.4; max-width: 1400px; }
+.small { font-size: 28px; line-height: 1.4; color: var(--mute); }
+.dark .small { color: var(--mute-dark); }
+
+.row { display: flex; gap: 32px; }
+.card {
+  flex: 1;
+  background: var(--card);
+  border: 2px solid var(--line);
+  border-radius: 24px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.dark .card { background: #1D2D28; border: 2px solid #35503F; }
+.blue .card { background: #2239AA; border: 2px solid #5C73E0; color: #F4F6FF; }
+.card .step { font-size: 28px; font-weight: 600; color: var(--accent); }
+.dark .card .step { color: var(--accent-soft); }
+.card .quote { font-size: 28px; line-height: 1.4; color: var(--mute); }
+
+.big { font-family: 'Bricolage Grotesque', Arial, sans-serif; font-size: 120px; font-weight: 700; line-height: 1; color: var(--accent); }
+.dark .big { color: var(--accent-soft); }
+
+table { font-size: 28px; color: #14211D; }
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1664px; font-size: 24px; line-height: 1.2; color: var(--mute); }
+.dark .foot { color: var(--mute-dark); }
+.blue .foot { color: #D6DEFF; }

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Book a pod</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.ph{position:relative;width:390px;height:844px;box-sizing:border-box;background:#fff;color:#222;font-family:'Patrick Hand','Comic Sans MS',cursive;font-size:18px;line-height:1.25;overflow:hidden;border:2px solid #222}
+.bar{height:60px;box-sizing:border-box;border-bottom:2px solid #222;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:24px;font-weight:700}
+.box{border:2px solid #222;border-radius:10px;background:#eceae4;box-sizing:border-box}
+.btn{min-height:48px;border:2px solid #222;border-radius:10px;background:#fff;font:inherit;font-weight:700;color:#222;padding:0 16px;cursor:pointer}
+.btn.pri{background:#222;color:#fff}
+.chip{min-height:44px;display:inline-flex;align-items:center;justify-content:center;border:2px solid #222;border-radius:22px;padding:0 14px;background:#fff;font:inherit;color:#222}
+.chip.on{background:#222;color:#fff}
+.mut{color:#555}
+.step{width:48px;padding:0;font-size:24px}
+.slot{min-height:48px;border:2px solid #222;border-radius:10px;background:#fff;font:inherit;color:#222;padding:0}
+.slot.on{background:#222;color:#fff;font-weight:700}
+.slot:disabled{background:repeating-linear-gradient(45deg,#fff,#fff 6px,#cfcfc7 6px,#cfcfc7 8px);color:#555;border-color:#777;text-decoration:line-through}
+.pod{height:64px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;background:#fff;width:100%;font:inherit;color:#222;text-align:left;cursor:pointer}
+.pod.on{border-width:4px;background:#eceae4}
+</style>
+</helmet>
+<div class="ph">
+  <div class="bar"><button class="btn" style="min-height:44px">Back</button><span>Book a pod</span><span style="width:70px"></span></div>
+  <div style="padding:16px;display:flex;flex-direction:column;gap:14px">
+    <div style="display:flex;gap:8px">
+      <button class="chip on" style="flex:1">Sat 12</button>
+      <button class="chip" style="flex:1">Sun 13</button>
+      <button class="chip" style="flex:1">Mon 14</button>
+      <button class="chip" style="flex:1">Tue 15</button>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <b>Group size</b>
+      <div style="display:flex;align-items:center;gap:12px">
+        <button class="btn step" aria-label="Fewer people">-</button>
+        <span style="font-size:22px;min-width:28px;text-align:center">4</span>
+        <button class="btn step" aria-label="More people">+</button>
+      </div>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <b>Duration</b>
+      <div style="display:flex;gap:8px">
+        <button class="chip">1 hour</button>
+        <button class="chip on">2 hours</button>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <b>Choose a pod</b>
+      <button class="box pod on"><span><b>Pod B</b> · Floor 2</span><span class="mut">up to 6 people</span></button>
+      <button class="box pod"><span><b>Pod C</b> · Floor 1</span><span class="mut">up to 4 people</span></button>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <b>Start time</b>
+      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px">
+        <button class="slot">9:00</button>
+        <button class="slot">10:00</button>
+        <button class="slot" disabled>11:00</button>
+        <button class="slot">12:00</button>
+        <button class="slot">1:00</button>
+        <button class="slot on">2:00</button>
+        <button class="slot">3:00</button>
+        <button class="slot" disabled>4:00</button>
+        <button class="slot">5:00</button>
+      </div>
+    </div>
+    <div class="mut" style="font-size:16px">A pod is released if nobody checks in within 10 minutes of the start time. Crossed-out times are taken.</div>
+  </div>
+  <div style="position:absolute;left:16px;right:16px;bottom:16px">
+    <button class="btn pri" style="width:100%;min-height:52px;font-size:20px">Review booking</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
